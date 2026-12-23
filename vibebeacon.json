@@ -1,0 +1,2869 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "vibebeacon-cli",
+    "version": "0.1.0"
+  },
+  "generatedAt": "2026-12-23T22:00:55.683Z",
+  "app": {
+    "name": "push-ups-app",
+    "kind": "other",
+    "aiTools": [
+      "cursor",
+      "claude-code",
+      "copilot"
+    ],
+    "appId": "11fe2cf8-7140-42f6-8179-962d72f14c29"
+  },
+  "packageManager": "npm",
+  "runtimes": [],
+  "frameworks": [],
+  "dependencies": [
+    {
+      "name": "@alloc/quick-lru",
+      "version": "5.3.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/code-frame",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/compat-data",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/core",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/generator",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-compilation-targets",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-globals",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-module-imports",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-module-transforms",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-plugin-utils",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-string-parser",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helper-validator-option",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/helpers",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/parser",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/plugin-transform-react-jsx-self",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/plugin-transform-react-jsx-source",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/template",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/traverse",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@babel/types",
+      "version": "7.29.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@emnapi/core",
+      "version": "1.11.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@emnapi/runtime",
+      "version": "1.11.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@emnapi/wasi-threads",
+      "version": "1.2.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/android-arm",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/android-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/android-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-arm",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/linux-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint-community/eslint-utils",
+      "version": "4.9.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint-community/regexpp",
+      "version": "4.12.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/config-array",
+      "version": "0.21.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/config-helpers",
+      "version": "0.4.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/core",
+      "version": "0.17.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/eslintrc",
+      "version": "3.3.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/js",
+      "version": "9.39.4",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/object-schema",
+      "version": "2.1.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@eslint/plugin-kit",
+      "version": "0.4.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@humanfs/core",
+      "version": "0.19.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@humanfs/node",
+      "version": "0.16.8",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@humanfs/types",
+      "version": "0.15.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@humanwhocodes/module-importer",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@humanwhocodes/retry",
+      "version": "0.4.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@jridgewell/remapping",
+      "version": "2.3.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@napi-rs/wasm-runtime",
+      "version": "1.1.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@playwright/test",
+      "version": "1.61.1",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-android-arm-eabi",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-android-arm64",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-darwin-arm64",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-darwin-x64",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-linux-arm-gnueabihf",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-linux-arm64-gnu",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-linux-arm64-musl",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-linux-x64-gnu",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-linux-x64-musl",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-win32-arm64-msvc",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-win32-ia32-msvc",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-js-win32-x64-msvc",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@resvg/resvg-wasm",
+      "version": "2.6.2",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@rolldown/pluginutils",
+      "version": "1.0.0-beta.27",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-android-arm-eabi",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-android-arm64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-darwin-arm64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-darwin-x64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-freebsd-arm64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-freebsd-x64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-linux-x64-musl",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-openbsd-x64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-openharmony-arm64",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/auth-js",
+      "version": "2.108.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/functions-js",
+      "version": "2.108.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/phoenix",
+      "version": "0.4.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/postgrest-js",
+      "version": "2.108.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/realtime-js",
+      "version": "2.108.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/storage-js",
+      "version": "2.108.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@supabase/supabase-js",
+      "version": "2.108.2",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/node",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-android-arm64",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-darwin-arm64",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-darwin-x64",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-freebsd-x64",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-arm64-gnu",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-arm64-musl",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-x64-gnu",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-x64-musl",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-win32-arm64-msvc",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/oxide-win32-x64-msvc",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tailwindcss/postcss",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@tanstack/query-core",
+      "version": "5.59.16",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@tanstack/react-query",
+      "version": "5.59.16",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "@tybys/wasm-util",
+      "version": "0.10.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/babel__core",
+      "version": "7.20.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/babel__generator",
+      "version": "7.27.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/babel__template",
+      "version": "7.4.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/babel__traverse",
+      "version": "7.28.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/chai",
+      "version": "5.2.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/deep-eql",
+      "version": "4.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/estree",
+      "version": "1.0.9",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/json-schema",
+      "version": "7.0.15",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/node",
+      "version": "22.15.3",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/prop-types",
+      "version": "15.7.15",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/react",
+      "version": "18.3.12",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@types/react-dom",
+      "version": "18.3.1",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/project-service",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/scope-manager",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/tsconfig-utils",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/type-utils",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/types",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/typescript-estree",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/utils",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@typescript-eslint/visitor-keys",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "version": "4.7.0",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@vitest/mocker",
+      "version": "5.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "@vitest/spy",
+      "version": "5.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "abbrev",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "acorn",
+      "version": "8.17.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "acorn-jsx",
+      "version": "5.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "ajv",
+      "version": "6.15.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "ansi-styles",
+      "version": "3.2.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "argparse",
+      "version": "2.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "array-find-index",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "asap",
+      "version": "2.0.6",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "assertion-error",
+      "version": "2.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "balanced-match",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "baseline-browser-mapping",
+      "version": "2.11.21",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "brace-expansion",
+      "version": "1.1.21",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "browserslist",
+      "version": "4.28.8",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "callsites",
+      "version": "3.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "caniuse-lite",
+      "version": "1.0.30001810",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "chai",
+      "version": "6.3.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "chalk",
+      "version": "2.4.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "color-convert",
+      "version": "1.9.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "color-name",
+      "version": "1.1.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "concat-map",
+      "version": "0.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "convert-source-map",
+      "version": "2.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "cookie",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "csstype",
+      "version": "3.2.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "date-fns",
+      "version": "4.1.0",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "date-fns-tz",
+      "version": "3.2.0",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "debug",
+      "version": "3.2.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "debuglog",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "deep-is",
+      "version": "0.1.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "dezalgo",
+      "version": "1.0.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "electron-to-chromium",
+      "version": "1.5.421",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "enhanced-resolve",
+      "version": "5.26.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "es-errors",
+      "version": "1.3.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "es-module-lexer",
+      "version": "2.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "esbuild",
+      "version": "0.25.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "escalade",
+      "version": "3.2.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "escape-string-regexp",
+      "version": "1.0.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "eslint",
+      "version": "9.39.4",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "eslint-plugin-react-hooks",
+      "version": "5.0.0",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "eslint-plugin-react-refresh",
+      "version": "0.4.14",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "eslint-scope",
+      "version": "8.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "eslint-visitor-keys",
+      "version": "4.2.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "espree",
+      "version": "10.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "esquery",
+      "version": "1.7.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "estraverse",
+      "version": "5.3.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "estree-walker",
+      "version": "3.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "esutils",
+      "version": "2.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "expect-type",
+      "version": "1.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "fast-json-stable-stringify",
+      "version": "2.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "fast-levenshtein",
+      "version": "2.0.6",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "fdir",
+      "version": "6.5.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "file-entry-cache",
+      "version": "8.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "find-up",
+      "version": "5.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "flat-cache",
+      "version": "4.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "flatted",
+      "version": "3.4.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "fs.realpath",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "fsevents",
+      "version": "2.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "function-bind",
+      "version": "1.1.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "gensync",
+      "version": "1.0.0-beta.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "glob",
+      "version": "7.2.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "glob-parent",
+      "version": "6.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "globals",
+      "version": "15.12.0",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "graceful-fs",
+      "version": "4.2.11",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "has-flag",
+      "version": "3.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "hasown",
+      "version": "2.0.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "hosted-git-info",
+      "version": "2.8.9",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "husky",
+      "version": "9.1.7",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "iceberg-js",
+      "version": "0.8.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "ignore",
+      "version": "5.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "import-fresh",
+      "version": "3.3.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "imurmurhash",
+      "version": "0.1.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "inflight",
+      "version": "1.0.6",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "inherits",
+      "version": "2.0.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "ios-vibrator-pro-max",
+      "version": "3.0.3",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "is-core-module",
+      "version": "2.16.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "is-extglob",
+      "version": "2.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "is-glob",
+      "version": "4.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "isexe",
+      "version": "2.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "jiti",
+      "version": "2.7.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "jsesc",
+      "version": "3.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "json-buffer",
+      "version": "3.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "json-parse-even-better-errors",
+      "version": "2.3.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "json-schema-traverse",
+      "version": "0.4.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "json-stable-stringify-without-jsonify",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "json5",
+      "version": "2.2.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "keyv",
+      "version": "4.5.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "levn",
+      "version": "0.4.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "license-checker",
+      "version": "25.0.1",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-android-arm64",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-darwin-arm64",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-darwin-x64",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-freebsd-x64",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-linux-arm64-gnu",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-linux-arm64-musl",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-linux-x64-gnu",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-linux-x64-musl",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-win32-arm64-msvc",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.32.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "locate-path",
+      "version": "6.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "lodash.merge",
+      "version": "4.6.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "lru-cache",
+      "version": "5.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "magic-string",
+      "version": "1.4.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "minimatch",
+      "version": "3.1.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "minimist",
+      "version": "1.2.8",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "mkdirp",
+      "version": "0.5.6",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "nanoid",
+      "version": "3.3.18",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "natural-compare",
+      "version": "1.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "node-releases",
+      "version": "2.0.54",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "nopt",
+      "version": "4.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "normalize-package-data",
+      "version": "2.5.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "npm-normalize-package-bin",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "obug",
+      "version": "2.2.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "once",
+      "version": "1.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "optionator",
+      "version": "0.9.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "os-homedir",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "os-tmpdir",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "osenv",
+      "version": "0.1.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "p-limit",
+      "version": "3.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "p-locate",
+      "version": "5.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "parent-module",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "path-exists",
+      "version": "4.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "path-is-absolute",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "path-key",
+      "version": "3.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "path-parse",
+      "version": "1.0.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "picocolors",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "picomatch",
+      "version": "4.0.7",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "playwright",
+      "version": "1.61.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "playwright-core",
+      "version": "1.61.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "postcss",
+      "version": "8.5.26",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "prelude-ls",
+      "version": "1.2.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "punycode",
+      "version": "2.3.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "react-refresh",
+      "version": "0.17.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "react-router",
+      "version": "7.18.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "react-router-dom",
+      "version": "7.18.5",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "read-installed",
+      "version": "4.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "read-package-json",
+      "version": "2.1.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "readdir-scoped-modules",
+      "version": "1.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "resolve",
+      "version": "1.22.12",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "resolve-from",
+      "version": "4.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "rollup",
+      "version": "4.62.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "scheduler",
+      "version": "0.23.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "semver",
+      "version": "6.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "set-cookie-parser",
+      "version": "2.7.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "slide",
+      "version": "1.1.6",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "source-map-js",
+      "version": "1.2.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-compare",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-correct",
+      "version": "3.2.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-exceptions",
+      "version": "2.5.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-expression-parse",
+      "version": "3.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-license-ids",
+      "version": "3.0.23",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-ranges",
+      "version": "2.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "spdx-satisfies",
+      "version": "4.0.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "std-env",
+      "version": "4.3.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "strip-json-comments",
+      "version": "3.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "supports-color",
+      "version": "7.2.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "supports-preserve-symlinks-flag",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "tailwind-merge",
+      "version": "2.6.1",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "tailwindcss",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "tapable",
+      "version": "2.3.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "tinybench",
+      "version": "6.2.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "tinyexec",
+      "version": "1.3.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "treeify",
+      "version": "1.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "ts-api-utils",
+      "version": "2.5.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "tslib",
+      "version": "2.8.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": false,
+      "resolved": true
+    },
+    {
+      "name": "type-check",
+      "version": "0.4.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "typescript",
+      "version": "5.6.3",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "typescript-eslint",
+      "version": "8.62.0",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "undici-types",
+      "version": "6.21.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "update-browserslist-db",
+      "version": "1.3.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "uri-js",
+      "version": "4.4.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "util-extend",
+      "version": "1.0.3",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "validate-npm-package-license",
+      "version": "3.0.4",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "vite",
+      "version": "6.4.6",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "vitest",
+      "version": "5.0.3",
+      "ecosystem": "npm",
+      "direct": true,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "which",
+      "version": "2.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "why-is-node-running",
+      "version": "3.2.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "word-wrap",
+      "version": "1.2.5",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "wrappy",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "yallist",
+      "version": "3.1.1",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "yaml",
+      "version": "2.9.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    },
+    {
+      "name": "yocto-queue",
+      "version": "0.1.0",
+      "ecosystem": "npm",
+      "direct": false,
+      "dev": true,
+      "resolved": true
+    }
+  ],
+  "services": [
+    {
+      "name": "supabase"
+    }
+  ],
+  "infrastructure": []
+}
