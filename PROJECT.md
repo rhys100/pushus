@@ -4,7 +4,7 @@ title: PushUS (push-ups-app)
 description: Private mates push-up challenge app (PushUS).
 tags: [pushus, mobile, supabase]
 status: active
-updated: 2026-08-15
+updated: 2026-12-24
 related: []
 ---
 
@@ -47,6 +47,12 @@ Fast daily logging, private groups, honest mate competition without creepy track
 - Respect AGPL and existing product rules in docs/.
 
 # Log
+
+## 2026-12-24
+
+* **What**: Patched vite, react-router, cross-spawn and semver for published advisories; VibeBeacon rescan went from 27 alerts to 1.
+* **Why**: VibeBeacon dependency review.
+* **Risk**: Low, patch and minor updates only. react-router is the only one shipped to users. **Rollback**: revert `package.json` and `package-lock.json`.
 
 ## 2026-08-15
 

@@ -3,7 +3,7 @@ type: Note
 title: PushUS dev log
 description: Knowledge page for push-ups-app/docs/dev-log.md.
 tags: [push-ups-app]
-updated: 2026-07-20
+updated: 2026-12-24
 ---
 
 # PushUS dev log
@@ -33,6 +33,14 @@ Maintenance rules: [docs-maintenance.md](./docs-maintenance.md).
 ---
 
 ## Daily notes
+
+### 2026-12-24 (dependency security patches)
+
+- Compatible patches only: `vite` 6.4.3 → 6.4.6, `react-router-dom`/`react-router` 7.18.3 → 7.18.5, `cross-spawn` 7.0.6 → 7.1.2, and all five `semver` copies (5.7.3, 6.3.2, 7.8.6). `set-cookie-parser` moved to 2.7.3 with react-router. No overrides needed.
+- `glob` 7.2.3 (via `license-checker`) stays: GHSA-c6wh-w8c3-cv3g only covers 14.0.0–14.0.5. VibeBeacon still lists it.
+- VibeBeacon reports one version per package name, so it missed the nested `semver` copies. Check the lockfile, not just the alert.
+- npm older than 11.10 ignores `min-release-age`; publish dates were checked by hand.
+- Known failure, same before and after: `e2e/mobile-layout.spec.ts` "about page source link" finds no github.com link.
 
 ### 2026-10-08 (Tailwind 3.4 → 4.3)
 
